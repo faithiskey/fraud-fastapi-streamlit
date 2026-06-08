@@ -1,4 +1,4 @@
-###Financial Fraud Detection App
+### Financial Fraud Detection App
 
 This project is a machine learning-powered fraud detection application built using Python, FastAPI, Streamlit, and Scikit-learn.
 
